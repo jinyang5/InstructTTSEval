@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local dataset/cache artifacts
+data/*.parquet
+data/.cache/
+
+# Generated audio outputs
+InstructTTSEval_local/outputs/
+*.wav
+*.mp3
+
+# Local runtime/cache artifacts
+InstructTTSEval_local/**/__pycache__/
+.DS_Store
+Thumbs.db

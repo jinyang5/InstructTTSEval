@@ -1,0 +1,125 @@
+id,task,instruction,audio_path,qwen2audio_score,qwen2audio_consistent,qwen2audio_reason,conflict_type
+zh_750_APS,APS,"性别: 男性.
+
+音高: 男性较低沉，句末显著下降.
+
+语速: 语速急促有力.
+
+音量: 音量高昂，近乎喊叫.
+
+年龄: 青年男性.
+
+清晰度: 发音清晰，字字分明.
+
+流畅度: 表达流利，一气呵成.
+
+口音: 普通话，带有京味儿化.
+
+音色质感: 音质坚实饱满.
+
+情绪: 强烈不满与懊悔.
+
+语调: 肯定式降调，语气坚决.
+
+性格: 性格直率，易表露激动情绪.",InstructTTSEval_local\outputs\qwen3tts\APS\zh_750_APS.wav,5,False,语速过快，与风格要求不符,high_score_but_inconsistent
+zh_615_APS,APS,"性别: 女性.
+
+音高: 女性高音区，情绪激动时尖锐拔高.
+
+语速: 语速全程急促.
+
+音量: 音量响亮，近乎呼喊.
+
+年龄: 中年女性.
+
+清晰度: 吐字清晰有力.
+
+流畅度: 言语流畅，无迟疑.
+
+口音: 北方口音特征明显.
+
+音色质感: 音色尖锐，情绪激动时略带嘶哑.
+
+情绪: 持续愤怒激动，表达强烈不满.
+
+语调: 语调高亢激昂，起伏大，多质问口气.
+
+性格: 性格刚烈，情绪外露，直接强势.",InstructTTSEval_local\outputs\qwen3tts\APS\zh_615_APS.wav,5,False,说话人是女性，但声音质感和语调不符合女性特点,high_score_but_inconsistent
+zh_615_APS,APS,"性别: 女性.
+
+音高: 女性高音区，情绪激动时尖锐拔高.
+
+语速: 语速全程急促.
+
+音量: 音量响亮，近乎呼喊.
+
+年龄: 中年女性.
+
+清晰度: 吐字清晰有力.
+
+流畅度: 言语流畅，无迟疑.
+
+口音: 北方口音特征明显.
+
+音色质感: 音色尖锐，情绪激动时略带嘶哑.
+
+情绪: 持续愤怒激动，表达强烈不满.
+
+语调: 语调高亢激昂，起伏大，多质问口气.
+
+性格: 性格刚烈，情绪外露，直接强势.",InstructTTSEval_local\outputs\qwen3tts\APS\zh_615_APS.wav,5,False,说话人是女性，但声音质感和语调不符合女性特点,positive_reason_but_inconsistent
+zh_732_APS,APS,"性别: 男性.
+
+音高: 音高偏高，起伏激烈.
+
+语速: 语速急促有力.
+
+音量: 音量洪亮，情绪激动处增强.
+
+年龄: 青年至中年.
+
+清晰度: 发音清晰，吐字用力.
+
+流畅度: 言语流畅，富有爆发力.
+
+口音: 标准普通话.
+
+音色质感: 音色尖锐，富有穿透力.
+
+情绪: 情绪激动，愤怒且轻蔑.
+
+语调: 语调高昂，充满挑衅与质疑.
+
+性格: 性格刚烈，情绪外放.",InstructTTSEval_local\outputs\qwen3tts\APS\zh_732_APS.wav,5,False,说话人的情绪和语气过于激烈和挑衅，不符合中性的情感表达。,high_score_but_inconsistent
+zh_732_APS,APS,"性别: 男性.
+
+音高: 音高偏高，起伏激烈.
+
+语速: 语速急促有力.
+
+音量: 音量洪亮，情绪激动处增强.
+
+年龄: 青年至中年.
+
+清晰度: 发音清晰，吐字用力.
+
+流畅度: 言语流畅，富有爆发力.
+
+口音: 标准普通话.
+
+音色质感: 音色尖锐，富有穿透力.
+
+情绪: 情绪激动，愤怒且轻蔑.
+
+语调: 语调高昂，充满挑衅与质疑.
+
+性格: 性格刚烈，情绪外放.",InstructTTSEval_local\outputs\qwen3tts\APS\zh_732_APS.wav,5,False,说话人的情绪和语气过于激烈和挑衅，不符合中性的情感表达。,positive_reason_but_inconsistent
+zh_606_DSD,DSD,"用稍快的语速表达,确保吐字清晰,语调在质问时显著上扬,带有自信果断的直接表达风格,展现出一种略带不满的质问者形象。",InstructTTSEval_local\outputs\qwen3tts\DSD\zh_606_DSD.wav,4,False,语速较快，语调上扬，表现出自信但略显不满的语气,high_score_but_inconsistent
+zh_699_DSD,DSD,"展现出略显焦虑的女性音色,音高适中但疑问句末有明显上扬,流畅度高但情绪转变时自然停顿,语气从略带不满逐渐过渡到犹豫不决和寻求建议的状态。",InstructTTSEval_local\outputs\qwen3tts\DSD\zh_699_DSD.wav,4,False,语速过快，且在情感转折时没有自然的停顿,high_score_but_inconsistent
+zh_675_RP,RP,"像是在电视辩论上和对手激烈争论的激情语气,一边说一边提高音调。",InstructTTSEval_local\outputs\qwen3tts\RP\zh_675_RP.wav,5,False,说话者的语调和强度表现出激烈的争论情绪，符合题目给出的风格要求。,high_score_but_inconsistent
+zh_675_RP,RP,"像是在电视辩论上和对手激烈争论的激情语气,一边说一边提高音调。",InstructTTSEval_local\outputs\qwen3tts\RP\zh_675_RP.wav,5,False,说话者的语调和强度表现出激烈的争论情绪，符合题目给出的风格要求。,positive_reason_but_inconsistent
+zh_473_RP,RP,正义记者揭露黑幕时怒斥不公。,InstructTTSEval_local\outputs\qwen3tts\RP\zh_473_RP.wav,5,False,说话者的情绪和语气表现出愤怒和决心，与正义记者揭露黑幕时怒斥不公的情境相符。,high_score_but_inconsistent
+zh_686_RP,RP,"在小区业主大会上对物业的不作为提出激烈抗议,情绪愈发激动,声音开始提高。",InstructTTSEval_local\outputs\qwen3tts\RP\zh_686_RP.wav,5,False,说话人的情绪和语调与要求的风格相符，但语速过快，不符合要求。,high_score_but_inconsistent
+zh_686_RP,RP,"在小区业主大会上对物业的不作为提出激烈抗议,情绪愈发激动,声音开始提高。",InstructTTSEval_local\outputs\qwen3tts\RP\zh_686_RP.wav,5,False,说话人的情绪和语调与要求的风格相符，但语速过快，不符合要求。,positive_reason_but_inconsistent
+zh_809_RP,RP,直言的主持人在节目中讽刺地笑谈社会现象。,InstructTTSEval_local\outputs\qwen3tts\RP\zh_809_RP.wav,5,False,语速过快，与风格中直言和随意的要求不符,high_score_but_inconsistent
+zh_289_RP,RP,在辩论赛上全力以赴的辩手。,InstructTTSEval_local\outputs\qwen3tts\RP\zh_289_RP.wav,5,False,语气不够激烈，没有辩论赛的感觉,high_score_but_inconsistent

@@ -1,0 +1,40 @@
+{
+  "total_samples": 60,
+  "quadrants": {
+    "A_rule_pass_qwen_pass": {
+      "count": 19,
+      "ratio": 0.31666666666666665
+    },
+    "B_rule_fail_qwen_pass": {
+      "count": 39,
+      "ratio": 0.65
+    },
+    "C_rule_pass_qwen_fail": {
+      "count": 0,
+      "ratio": 0.0
+    },
+    "D_rule_fail_qwen_fail": {
+      "count": 2,
+      "ratio": 0.03333333333333333
+    },
+    "unknown": {
+      "count": 0,
+      "ratio": 0.0
+    }
+  },
+  "by_task": {
+    "APS": {
+      "B_rule_fail_qwen_pass": 12,
+      "A_rule_pass_qwen_pass": 8
+    },
+    "DSD": {
+      "B_rule_fail_qwen_pass": 10,
+      "A_rule_pass_qwen_pass": 10
+    },
+    "RP": {
+      "B_rule_fail_qwen_pass": 17,
+      "D_rule_fail_qwen_fail": 2,
+      "A_rule_pass_qwen_pass": 1
+    }
+  }
+}

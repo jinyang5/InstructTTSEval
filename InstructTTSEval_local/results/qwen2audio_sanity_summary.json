@@ -1,0 +1,25 @@
+{
+  "total_rows": 180,
+  "errors": 0,
+  "by_test_type": {
+    "contradictory": {
+      "samples": 60,
+      "valid_consistency": 60,
+      "consistency": 0.26666666666666666,
+      "avg_score": 4.183333333333334
+    },
+    "matched": {
+      "samples": 60,
+      "valid_consistency": 60,
+      "consistency": 0.8,
+      "avg_score": 4.9
+    },
+    "mismatched": {
+      "samples": 60,
+      "valid_consistency": 60,
+      "consistency": 0.7333333333333333,
+      "avg_score": 4.85
+    }
+  },
+  "warning": "mismatched consistency > 60%; judge may be lenient or not sensitive to instruction mismatch"
+}

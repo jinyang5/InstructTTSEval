@@ -1,0 +1,27 @@
+{
+  "total_samples": 60,
+  "valid_scores": 60,
+  "errors": 0,
+  "overall_avg_score_1_5": 4.9,
+  "overall_consistency_rate": 0.8,
+  "by_task": {
+    "APS": {
+      "samples": 20,
+      "valid_scores": 20,
+      "avg_score_1_5": 5.0,
+      "consistency_rate": 0.85
+    },
+    "DSD": {
+      "samples": 20,
+      "valid_scores": 20,
+      "avg_score_1_5": 4.9,
+      "consistency_rate": 0.9
+    },
+    "RP": {
+      "samples": 20,
+      "valid_scores": 20,
+      "avg_score_1_5": 4.8,
+      "consistency_rate": 0.65
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "by_task": {
+    "APS": 0.4083333333333333,
+    "DSD": 0.5092592592592592,
+    "RP": 0.2222222222222222
+  },
+  "by_attribute": {
+    "pitch_accuracy": 0.7058823529411765,
+    "rate_accuracy": 0.4166666666666667,
+    "energy_accuracy": 0.09375
+  },
+  "overall_controllability_score": 0.4242424242424242,
+  "total_samples": 60,
+  "valid_samples": 44
+}

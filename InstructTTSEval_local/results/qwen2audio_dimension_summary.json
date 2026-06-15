@@ -1,0 +1,114 @@
+{
+  "total_samples": 60,
+  "errors": 0,
+  "overall_strict_consistency": 0.08333333333333333,
+  "by_task": {
+    "APS": {
+      "samples": 20,
+      "strict_consistency": 0.15,
+      "avg_dimension_score": 0.7017628205128205
+    },
+    "DSD": {
+      "samples": 20,
+      "strict_consistency": 0.1,
+      "avg_dimension_score": 0.6087797619047619
+    },
+    "RP": {
+      "samples": 20,
+      "strict_consistency": 0.0,
+      "avg_dimension_score": 0.38125
+    }
+  },
+  "dimension_match_rate": {
+    "gender": 0.8888888888888888,
+    "pitch": 0.5384615384615384,
+    "rate": 0.5294117647058824,
+    "volume_energy": 0.38235294117647056,
+    "age": 0.18518518518518517,
+    "clarity": 0.7096774193548387,
+    "fluency": 0.4827586206896552,
+    "accent": 0.52,
+    "texture": 0.0,
+    "emotion": 0.24242424242424243,
+    "tone": 0.1111111111111111,
+    "personality": 0.03333333333333333,
+    "role_play": 0.14285714285714285,
+    "dynamic_change": 0.07692307692307693
+  },
+  "dimension_failure_rate": {
+    "gender": 0.0,
+    "pitch": 0.10256410256410256,
+    "rate": 0.058823529411764705,
+    "volume_energy": 0.0,
+    "age": 0.0,
+    "clarity": 0.0,
+    "fluency": 0.0,
+    "accent": 0.28,
+    "texture": 0.17647058823529413,
+    "emotion": 0.0,
+    "tone": 0.0,
+    "personality": 0.0,
+    "role_play": 0.7142857142857143,
+    "dynamic_change": 0.15384615384615385
+  },
+  "easiest_failure_dimensions": [
+    [
+      "role_play",
+      0.7142857142857143
+    ],
+    [
+      "accent",
+      0.28
+    ],
+    [
+      "texture",
+      0.17647058823529413
+    ],
+    [
+      "dynamic_change",
+      0.15384615384615385
+    ],
+    [
+      "pitch",
+      0.10256410256410256
+    ],
+    [
+      "rate",
+      0.058823529411764705
+    ],
+    [
+      "gender",
+      0.0
+    ],
+    [
+      "volume_energy",
+      0.0
+    ],
+    [
+      "age",
+      0.0
+    ],
+    [
+      "clarity",
+      0.0
+    ],
+    [
+      "fluency",
+      0.0
+    ],
+    [
+      "emotion",
+      0.0
+    ],
+    [
+      "tone",
+      0.0
+    ],
+    [
+      "personality",
+      0.0
+    ]
+  ],
+  "role_play_failure_rate": 0.7142857142857143,
+  "dynamic_change_failure_rate": 0.15384615384615385
+}

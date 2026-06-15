@@ -1,0 +1,12 @@
+datasets
+pandas
+numpy
+tqdm
+soundfile
+librosa
+scipy
+jiwer
+
+# Optional:
+# faster-whisper
+# openpyxl

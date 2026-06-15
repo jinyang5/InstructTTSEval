@@ -1,0 +1,27 @@
+{
+  "total_rows": 180,
+  "errors": 0,
+  "by_test_type": {
+    "contradictory": {
+      "samples": 60,
+      "valid_consistency": 60,
+      "strict_consistency": 0.06666666666666667,
+      "avg_dimension_score": 0.6788888888888888
+    },
+    "matched": {
+      "samples": 60,
+      "valid_consistency": 60,
+      "strict_consistency": 0.08333333333333333,
+      "avg_dimension_score": 0.5639308608058607
+    },
+    "mismatched": {
+      "samples": 60,
+      "valid_consistency": 60,
+      "strict_consistency": 0.13333333333333333,
+      "avg_dimension_score": 0.5867628205128205
+    }
+  },
+  "warning": "",
+  "matched_minus_mismatched": -0.05,
+  "matched_minus_contradictory": 0.016666666666666663
+}

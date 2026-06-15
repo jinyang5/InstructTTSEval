@@ -1,0 +1,11 @@
+error_type,count
+speed_too_fast,2
+speed_too_slow,0
+pitch_mismatch,0
+energy_mismatch,1
+gender_mismatch,0
+emotion_mismatch,1
+tone_mismatch,0
+role_not_expressed,0
+dynamic_change_missing,0
+unclear_other,0
